@@ -1,5 +1,3 @@
-<h1>Networking Protocol</h1>
-
 Chips2 works by sending unsigned bytes to and from the client and server. To convert an unsinged byte to an integer, the program adds 128 to the value and vice versa.
 The network is managed by a series of states as follows:
 
